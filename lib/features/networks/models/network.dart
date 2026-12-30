@@ -1,14 +1,6 @@
 import 'package:card_keep/core/constants/db_columns.dart';
 
 class Network {
-  final String id;
-  final String name;
-  final DateTime createdAt;
-  final bool isActive;
-  final bool isDeleted;
-  final DateTime updatedAt;
-
-
   const Network({
     required this.id,
     required this.name,
@@ -27,6 +19,13 @@ class Network {
       updatedAt: DateTime.parse(map[DbColumns.updatedAt] as String)
     );
   }
+
+  final String id;
+  final String name;
+  final DateTime createdAt;
+  final bool isActive;
+  final bool isDeleted;
+  final DateTime updatedAt;
 
   // Convert Network Object to SQLite Map
   Map<String, dynamic> toMap() {

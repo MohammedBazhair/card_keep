@@ -4,22 +4,6 @@ import '../../../core/enums/data_unit.dart';
 import '../../../core/enums/validity_unit.dart';
 
 class InternetCard {
-  final String id;
-  final String networkId;
-  final String code;
-  final int price;
-
-  final int dataAmount;
-  final DataUnit dataUnit;
-
-  final int validityValue;
-  final ValidityUnit validityUnit;
-
-  final DateTime createdAt;
-  final DateTime updatedAt;
-
-  final bool isDeleted;
-
   const InternetCard({
     required this.id,
     required this.networkId,
@@ -52,6 +36,22 @@ class InternetCard {
       isDeleted: (map[DbColumns.isDeleted] as int) == 1,
     );
   }
+
+  final String id;
+  final String networkId;
+  final String code;
+  final int price;
+
+  final int dataAmount;
+  final DataUnit dataUnit;
+
+  final int validityValue;
+  final ValidityUnit validityUnit;
+
+  final DateTime createdAt;
+  final DateTime updatedAt;
+
+  final bool isDeleted;
 
   Map<String, dynamic> toMap() {
     return {

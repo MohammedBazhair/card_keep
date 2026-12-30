@@ -1,6 +1,7 @@
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
+
 import '../controllers/qr_providers.dart';
 import '../presentation/handle_qr_states.dart';
 import '../widgets/scanner_actions.dart';

@@ -14,14 +14,6 @@ import 'sync_enums.dart';
 
 
 class SyncChange {
-  final String changeId;
-  final String originDeviceId;
-  final String tableName;
-  final String recordId;
-  final SyncOperation operation;
-  final Map<String, dynamic> payload;
-  final DateTime changedAt;
-
   const SyncChange({
     required this.changeId,
     required this.originDeviceId,
@@ -45,6 +37,14 @@ class SyncChange {
       changedAt: DateTime.parse(map[DbColumns.changedAt] as String),
     );
   }
+
+  final String changeId;
+  final String originDeviceId;
+  final String tableName;
+  final String recordId;
+  final SyncOperation operation;
+  final Map<String, dynamic> payload;
+  final DateTime changedAt;
 
   Map<String, dynamic> toMap() {
     return {

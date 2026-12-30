@@ -3,14 +3,6 @@ import 'sync_enums.dart';
 
 /// يمثل أي جهاز موثوق تم ربطه بحسابك عن طريق QR.
 class SyncDevice {
-  final String deviceId;
-  final String deviceName;
-  final DevicePlatform platform;
-  final String publicKey;
-  final DateTime createdAt;
-  final DateTime? lastSeenAt;
-  final DateTime? revokedAt;
-
   const SyncDevice({
     required this.deviceId,
     required this.deviceName,
@@ -20,8 +12,6 @@ class SyncDevice {
     this.lastSeenAt,
     this.revokedAt,
   });
-
-  bool get isRevoked => revokedAt != null;
 
   // DateTime? في lastSeenAt وrevokedAt لأن الجهاز قد يكون جديدًا ولم يتصل بعد، أو لم يتم إلغاء الثقة به.
 
@@ -40,6 +30,16 @@ class SyncDevice {
           : DateTime.parse(map[DbColumns.revokedAt] as String),
     );
   }
+
+  final String deviceId;
+  final String deviceName;
+  final DevicePlatform platform;
+  final String publicKey;
+  final DateTime createdAt;
+  final DateTime? lastSeenAt;
+  final DateTime? revokedAt;
+
+  bool get isRevoked => revokedAt != null;
 
   Map<String, dynamic> toMap() {
     return {

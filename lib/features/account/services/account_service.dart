@@ -11,9 +11,9 @@ final accountServiceProvider = Provider<AccountService>((ref) {
 });
 
 class AccountService {
-  final LocalDatabaseService _localDb;
-
   AccountService(this._localDb);
+
+  final LocalDatabaseService _localDb;
 
   /// الحصول على الحساب المحلي الوحيد.
   Future<LocalAccount?> getAccount() async {

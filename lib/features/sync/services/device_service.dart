@@ -13,9 +13,9 @@ final deviceServiceProvider = Provider<DeviceService>((ref) {
 });
 
 class DeviceService {
-  final LocalDatabaseService _localDb;
-
   DeviceService(this._localDb);
+
+  final LocalDatabaseService _localDb;
 
   /// الحصول على بيانات جهاز معين.
   Future<SyncDevice?> getDevice(String deviceId) async {

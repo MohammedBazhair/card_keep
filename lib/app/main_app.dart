@@ -14,7 +14,7 @@ class MainApp extends StatelessWidget {
       theme: buildCardKeepLightTheme(),
       locale: const Locale('ar'),
       supportedLocales: const [Locale('en'), Locale('ar')],
-      localizationsDelegates: [
+      localizationsDelegates: const [
         GlobalMaterialLocalizations.delegate,
         GlobalWidgetsLocalizations.delegate,
       ],

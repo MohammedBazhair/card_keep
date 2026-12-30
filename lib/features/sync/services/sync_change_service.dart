@@ -11,9 +11,9 @@ final syncChangeServiceProvider = Provider<SyncChangeService>((ref) {
 });
 
 class SyncChangeService {
-  final LocalDatabaseService _localDb;
-
   SyncChangeService(this._localDb);
+
+  final LocalDatabaseService _localDb;
 
   /// تسجيل تغيير جديد.
   Future<void> recordChange(SyncChange change) async {

@@ -2,10 +2,6 @@ import '../../../../core/constants/db_columns.dart';
 
 /// يمثل الحساب الشخصي الموجود على الجهاز.
 class LocalAccount {
-  final String accountId;
-  final String displayName;
-  final DateTime createdAt;
-
   const LocalAccount({
     required this.accountId,
     required this.displayName,
@@ -19,6 +15,10 @@ class LocalAccount {
       createdAt: DateTime.parse(map[DbColumns.createdAt] as String),
     );
   }
+
+  final String accountId;
+  final String displayName;
+  final DateTime createdAt;
 
   Map<String, dynamic> toMap() {
     return {

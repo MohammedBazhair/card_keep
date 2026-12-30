@@ -1,11 +1,13 @@
 // ignore_for_file: non_const_call_to_literal_constructor
 
 import 'dart:async';
-import 'package:material_ui/material_ui.dart';
+
 import 'package:flutter_riverpod/legacy.dart';
 import 'package:image_gallery_saver_plus/image_gallery_saver_plus.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
 import 'package:pretty_qr_code/pretty_qr_code.dart';
+
 import '../models/qr_data.dart';
 import 'qr_scanner_state.dart';
 import 'qr_state.dart';

@@ -13,9 +13,9 @@ final carderviceProvider = Provider<CardService>((ref) {
 });
 
 class CardService {
-  final LocalDatabaseService _localDb;
-
   CardService(this._localDb);
+
+  final LocalDatabaseService _localDb;
 
   Future<List<InternetCard>> getCards(String networkId) async {
     final rows = await _localDb.readRows(

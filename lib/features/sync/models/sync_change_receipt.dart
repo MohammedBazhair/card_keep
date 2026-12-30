@@ -5,10 +5,6 @@ import '../../../../core/constants/db_columns.dart';
 /// يمثل تأكيد أن جهازًا معينًا استلم تغييرًا معينًا.
 
 class SyncChangeReceipt {
-  final String deviceId;
-  final String changeId;
-  final DateTime receivedAt;
-
   const SyncChangeReceipt({
     required this.deviceId,
     required this.changeId,
@@ -22,6 +18,10 @@ class SyncChangeReceipt {
       receivedAt: DateTime.parse(map[DbColumns.receivedAt] as String),
     );
   }
+
+  final String deviceId;
+  final String changeId;
+  final DateTime receivedAt;
 
   Map<String, dynamic> toMap() {
     return {

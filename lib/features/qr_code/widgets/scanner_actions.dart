@@ -1,7 +1,8 @@
 import 'package:card_keep/core/constants/log.dart';
 import 'package:card_keep/core/theme/app_colors.dart';
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
+
 import '../controllers/qr_providers.dart';
 import 'filled_icon_button.dart';
 

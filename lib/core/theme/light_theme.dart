@@ -127,22 +127,6 @@ abstract final class CardKeepVoucherStyles {
 /// Custom semantic and surface container colors for CardKeep
 @immutable
 class CardKeepSemanticColors extends ThemeExtension<CardKeepSemanticColors> {
-  final Color success;
-  final Color onSuccess;
-  final Color successContainer;
-  final Color onSuccessContainer;
-
-  final Color warning;
-  final Color onWarning;
-  final Color warningContainer;
-  final Color onWarningContainer;
-
-  final Color accent;
-  final Color surfaceContainerLowest;
-  final Color surfaceContainerLow;
-  final Color surfaceContainerHigh;
-  final Color surfaceContainerHighest;
-
   const CardKeepSemanticColors({
     required this.success,
     required this.onSuccess,
@@ -158,6 +142,22 @@ class CardKeepSemanticColors extends ThemeExtension<CardKeepSemanticColors> {
     required this.surfaceContainerHigh,
     required this.surfaceContainerHighest,
   });
+
+  final Color success;
+  final Color onSuccess;
+  final Color successContainer;
+  final Color onSuccessContainer;
+
+  final Color warning;
+  final Color onWarning;
+  final Color warningContainer;
+  final Color onWarningContainer;
+
+  final Color accent;
+  final Color surfaceContainerLowest;
+  final Color surfaceContainerLow;
+  final Color surfaceContainerHigh;
+  final Color surfaceContainerHighest;
 
   static const CardKeepSemanticColors light = CardKeepSemanticColors(
     success: AppLightColors.success,

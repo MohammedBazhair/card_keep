@@ -13,9 +13,9 @@ final networkServiceProvider = Provider<NetworkService>((ref) {
 });
 
 class NetworkService {
-  final LocalDatabaseService _localDb;
-
   NetworkService(this._localDb);
+
+  final LocalDatabaseService _localDb;
 
   Future<List<Network>> getNetworks() async {
     final rows = await _localDb.readRows(

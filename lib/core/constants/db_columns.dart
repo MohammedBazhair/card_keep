@@ -41,4 +41,11 @@ class DbColumns {
   static const payload = 'payload';
   static const changedAt = 'changed_at';
   static const receivedAt = 'received_at';
+
+  static const ipAddress = 'ip_address';
+  static const port = 'port';
+  static const lastSeen = 'last_seen';
+
+  static const requestId = 'request_id';
+  static const requestedAt = 'requested_at';
 }

@@ -1,5 +1,5 @@
-import '../constants/db_tables.dart';
 import '../constants/db_columns.dart';
+import '../constants/db_tables.dart';
 
 class DbQueries {
   DbQueries._();

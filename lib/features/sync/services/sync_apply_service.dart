@@ -17,11 +17,11 @@ final syncApplyServiceProvider = Provider<SyncApplyService>((ref) {
 });
 
 class SyncApplyService {
+  SyncApplyService(this._localDb, this._syncChangeService, this._deviceService);
+
   final LocalDatabaseService _localDb;
   final SyncChangeService _syncChangeService;
   final DeviceService _deviceService;
-
-  SyncApplyService(this._localDb, this._syncChangeService, this._deviceService);
 
   /// تطبيق تغيير وارد من جهاز آخر.
   ///
