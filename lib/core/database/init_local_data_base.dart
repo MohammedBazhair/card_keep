@@ -59,4 +59,17 @@ Future<void> _onCreate(Database db, int version) async {
   await db.execute(DbQueries.createTableInternetCardsQuery);
 
   await db.execute(DbQueries.createIndexesQuery);
+
+    // Account and devices
+  await db.execute(DbQueries.createTableLocalAccountQuery);
+  await db.execute(DbQueries.createTableSyncDevicesQuery);
+  await db.execute(DbQueries.createTableLocalDeviceQuery);
+
+  // Sync tables
+  await db.execute(DbQueries.createTableSyncChangesQuery);
+  await db.execute(DbQueries.createTableSyncChangeReceiptsQuery);
+
+  // Indexes
+  await db.execute(DbQueries.createIndexesQuery);
+  await db.execute(DbQueries.createSyncIndexesQuery);
 }

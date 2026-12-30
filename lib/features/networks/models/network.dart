@@ -5,12 +5,15 @@ class Network {
   final String name;
   final DateTime createdAt;
   final bool isActive;
+  final bool isDeleted;
+  final DateTime updatedAt;
+
 
   const Network({
     required this.id,
     required this.name,
     required this.createdAt,
-    this.isActive = true,
+    this.isActive = true, this.isDeleted=false, required this.updatedAt,
   });
 
   // Convert SQLite Map to Network Object
@@ -20,6 +23,8 @@ class Network {
       name: map[DbColumns.name] as String,
       createdAt: DateTime.parse(map[DbColumns.createdAt] as String),
       isActive: (map[DbColumns.isActive] as int) == 1,
+      isDeleted: (map[DbColumns.isDeleted] as int) == 1,
+      updatedAt: DateTime.parse(map[DbColumns.updatedAt] as String)
     );
   }
 
@@ -29,7 +34,9 @@ class Network {
       DbColumns.id: id,
       DbColumns.name: name,
       DbColumns.createdAt: createdAt.toIso8601String(),
+      DbColumns.updatedAt: updatedAt.toIso8601String(),
       DbColumns.isActive: isActive ? 1 : 0,
+      DbColumns.isDeleted: isDeleted ? 1 : 0,
     };
   }
 
@@ -37,13 +44,17 @@ class Network {
     String? id,
     String? name,
     DateTime? createdAt,
+    DateTime? updatedAt,
     bool? isActive,
+    bool? isDeleted,
   }) {
     return Network(
       id: id ?? this.id,
       name: name ?? this.name,
       createdAt: createdAt ?? this.createdAt,
+      updatedAt: updatedAt ?? this.updatedAt,
       isActive: isActive ?? this.isActive,
+      isDeleted: isDeleted ?? this.isDeleted,
     );
   }
 }
